@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Getopt-Class/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Getopt-Class/actions)
 # NAME
 
 Getopt::Class - simple and tiny script class builder
